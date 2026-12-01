@@ -2,6 +2,8 @@ import java.time.LocalDate;
 import java.util.ArrayList;
 import java.util.Scanner;
 
+
+//book class
 class Book {
     private int bookId;
     private String bookName;
@@ -69,6 +71,8 @@ class Book {
     }
 }
 
+
+//user class
 class User{
     private int userId;
     private String userName;
@@ -111,6 +115,8 @@ class User{
 
 }
 
+
+//issue record class
 class IssueRecord{
     private int issueId;
     private int bookId;
@@ -168,7 +174,7 @@ class IssueRecord{
 }
 
 
-
+//library class
 class Library {
    private  ArrayList<Book> books = new ArrayList<>();
     private ArrayList<User> users = new ArrayList<>();
@@ -176,6 +182,8 @@ class Library {
 
      private int nextIssueId = 1;
 
+
+    //helper methods
     //find book using book id
    private Book findBook(int bookId) {
         for(Book book:books){
@@ -285,7 +293,7 @@ class Library {
         System.out.println("Book deleted successfully.");
     }
 
-
+    // CURD operations for user,
     //addUser
     public void addUser(User user){
          if(findUser(user.getUserId()) !=null){
@@ -355,7 +363,7 @@ class Library {
         System.out.println("User deleted successfully.");
     }
 
- // ---------------- ISSUE BOOK ----------------
+ //issue book
 
     public void issueBook(int bookId, int userId) {
 
@@ -440,7 +448,7 @@ public class LibraryManagementSystem {
 
         while (true) {
 
-            System.out.println("\n===== LIBRARY MANAGEMENT SYSTEM =====");
+            System.out.println("LIBRARY MANAGEMENT SYSTEM");
 
             System.out.println("1. Add Book");
             System.out.println("2. View Books");
