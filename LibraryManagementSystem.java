@@ -148,7 +148,7 @@ class IssueRecord{
     }
 
     public boolean isIssued(){
-        return issueDate==null;
+        return returnDate==null;
     }
     
     public void returnBook(){
